@@ -1,6 +1,6 @@
 # Md Rifat Alam Pomil - Personal Website
 
-You can find it Live here: https://rifatpomil.github.io/Personal-Website/
+You can find it live here: [Personal Website](https://rifatpomil.github.io/Personal-Website/)
 
 This is my personal portfolio website showcasing my experience, education, projects, and publications.
 
